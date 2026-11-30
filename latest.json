@@ -1,0 +1,1448 @@
+{
+ "generated_at": "2026-11-30T12:10:16Z",
+ "timezone": "Europe/Paris",
+ "today": "2026-11-30",
+ "mode": "complet",
+ "sectors": {
+  "labenne": {
+   "name": "Labenne",
+   "lat": 43.596,
+   "lon": -1.458
+  },
+  "capbreton": {
+   "name": "Capbreton",
+   "lat": 43.643,
+   "lon": -1.44
+  },
+  "hossegor": {
+   "name": "Hossegor",
+   "lat": 43.665,
+   "lon": -1.44
+  },
+  "seignosse": {
+   "name": "Seignosse",
+   "lat": 43.7,
+   "lon": -1.437
+  }
+ },
+ "forecast": {
+  "labenne": {
+   "palombe": {
+    "2026-11-30": {
+     "level": "maybe",
+     "word": "Possible",
+     "score": 2,
+     "total": 3,
+     "criteria": [
+      {
+       "ok": true,
+       "label": "Vent de secteur nord à sud-est",
+       "detail": "À 8 h : est, 5 km/h"
+      },
+      {
+       "ok": true,
+       "label": "Pas de pluie dans la matinée",
+       "detail": "0.0 mm entre 7 h et 11 h"
+      },
+      {
+       "ok": false,
+       "label": "Ciel lisible, pas de brume",
+       "detail": "Nuages bas 88 % · brume à 7 h, 8 h, 9 h, 10 h"
+      },
+      {
+       "ok": true,
+       "label": "Pas de coup de vent",
+       "detail": "Rafales jusqu'à 19 km/h",
+       "blocking": true
+      }
+     ],
+     "window": {
+      "label": "Fenêtre probable",
+      "start": 660,
+      "end": 750,
+      "text": "11 h à 12 h 30"
+     },
+     "sunrise": "8 h 19",
+     "wind": {
+      "dir": 97,
+      "speed": 5,
+      "dir_short": "E",
+      "dir_name": "est",
+      "force": "calme"
+     },
+     "wind_800": {
+      "dir": 37,
+      "speed": 11,
+      "dir_short": "NE"
+     },
+     "reading": "Vent quasi nul : les vols passent à leur hauteur habituelle, la dune ne les concentre pas.",
+     "fog": {
+      "hours": [
+       7,
+       8,
+       9,
+       10
+      ],
+      "clear_at": 11,
+      "method": "humidite",
+      "min_visibility_m": null,
+      "max_humidity_pct": 98
+     },
+     "hours": [
+      {
+       "h": 6,
+       "wind_dir": 94.52262789569795,
+       "wind_speed": 8.311964998953044,
+       "gusts": 20.5483052065596,
+       "wind_dir_800": 56.597804454873824,
+       "wind_speed_800": 16.13121875324652,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 94.00329994596541,
+       "humidity": 97.8752326965332
+      },
+      {
+       "h": 7,
+       "wind_dir": 100.16452680528164,
+       "wind_speed": 7.830971455201507,
+       "gusts": 18.53143609855324,
+       "wind_dir_800": 57.654041362643284,
+       "wind_speed_800": 13.863001299058721,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 63.50329994596541,
+       "humidity": 98.16303443908691
+      },
+      {
+       "h": 8,
+       "wind_dir": 97.40771763026714,
+       "wind_speed": 5.208597898716107,
+       "gusts": 16.691846375819296,
+       "wind_dir_800": 37.48735343631148,
+       "wind_speed_800": 11.38820324485746,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 74.50329994596541,
+       "humidity": 98.22948455810547
+      },
+      {
+       "h": 9,
+       "wind_dir": 90.12930055614561,
+       "wind_speed": 4.788884766306729,
+       "gusts": 10.058977899514138,
+       "wind_dir_800": 30.373797674168088,
+       "wind_speed_800": 13.262255855428878,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 100.00329994596541,
+       "humidity": 98.22756004333496
+      },
+      {
+       "h": 10,
+       "wind_dir": 95.7534176420886,
+       "wind_speed": 7.4066001693718135,
+       "gusts": 17.93061064425856,
+       "wind_dir_800": 54.939430438284376,
+       "wind_speed_800": 10.383796400220593,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 100.00329994596541,
+       "humidity": 97.78962516784668
+      },
+      {
+       "h": 11,
+       "wind_dir": 88.01775754988194,
+       "wind_speed": 7.722731453552842,
+       "gusts": 18.940389337856324,
+       "wind_dir_800": 81.80780123899382,
+       "wind_speed_800": 7.784373038672621,
+       "visibility": null,
+       "precip": 0.001953125,
+       "cloud_low": 100.00329994596541,
+       "humidity": 95.46009063720703
+      },
+      {
+       "h": 12,
+       "wind_dir": 92.75062444183277,
+       "wind_speed": 7.830394153296948,
+       "gusts": 19.56621778551489,
+       "wind_dir_800": 97.17328734223571,
+       "wind_speed_800": 6.410178244077008,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 100.00329994596541,
+       "humidity": 94.40134620666504
+      }
+     ]
+    },
+    "2026-12-01": null
+   },
+   "grives": {
+    "2026-11-30": {
+     "level": "good",
+     "word": "Ça devrait passer",
+     "score": 3,
+     "total": 3,
+     "criteria": [
+      {
+       "ok": true,
+       "label": "Vent de nuit porteur (nord-ouest à est)",
+       "detail": "Moyenne de la nuit : est, 7 km/h"
+      },
+      {
+       "ok": true,
+       "label": "Nuit sèche",
+       "detail": "0.0 mm entre 19 h et 7 h"
+      },
+      {
+       "ok": true,
+       "label": "Aube calme et sèche",
+       "detail": "Vent moyen 6 km/h, pluie 0.0 mm (7 h – 10 h)"
+      }
+     ],
+     "window": {
+      "label": "Posées probables",
+      "start": 469,
+      "end": 630,
+      "text": "7 h 49 à 10 h 30"
+     },
+     "sunrise": "8 h 19",
+     "wind": {
+      "dir": 97,
+      "speed": 5,
+      "dir_short": "E",
+      "dir_name": "est",
+      "force": "calme"
+     },
+     "wind_800": {
+      "dir": 37,
+      "speed": 11,
+      "dir_short": "NE"
+     },
+     "reading": "Nuit à vent porteur et sèche : bonne nuit pour une arrivée de grives. Regarde les pins et les haies dès l'aube.",
+     "fog": {
+      "hours": [
+       7,
+       8,
+       9,
+       10
+      ],
+      "clear_at": 11,
+      "method": "humidite",
+      "min_visibility_m": null,
+      "max_humidity_pct": 98
+     },
+     "hours": [
+      {
+       "h": 6,
+       "wind_dir": 94.52262789569795,
+       "wind_speed": 8.311964998953044,
+       "gusts": 20.5483052065596,
+       "wind_dir_800": 56.597804454873824,
+       "wind_speed_800": 16.13121875324652,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 94.00329994596541,
+       "humidity": 97.8752326965332
+      },
+      {
+       "h": 7,
+       "wind_dir": 100.16452680528164,
+       "wind_speed": 7.830971455201507,
+       "gusts": 18.53143609855324,
+       "wind_dir_800": 57.654041362643284,
+       "wind_speed_800": 13.863001299058721,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 63.50329994596541,
+       "humidity": 98.16303443908691
+      },
+      {
+       "h": 8,
+       "wind_dir": 97.40771763026714,
+       "wind_speed": 5.208597898716107,
+       "gusts": 16.691846375819296,
+       "wind_dir_800": 37.48735343631148,
+       "wind_speed_800": 11.38820324485746,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 74.50329994596541,
+       "humidity": 98.22948455810547
+      },
+      {
+       "h": 9,
+       "wind_dir": 90.12930055614561,
+       "wind_speed": 4.788884766306729,
+       "gusts": 10.058977899514138,
+       "wind_dir_800": 30.373797674168088,
+       "wind_speed_800": 13.262255855428878,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 100.00329994596541,
+       "humidity": 98.22756004333496
+      },
+      {
+       "h": 10,
+       "wind_dir": 95.7534176420886,
+       "wind_speed": 7.4066001693718135,
+       "gusts": 17.93061064425856,
+       "wind_dir_800": 54.939430438284376,
+       "wind_speed_800": 10.383796400220593,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 100.00329994596541,
+       "humidity": 97.78962516784668
+      },
+      {
+       "h": 11,
+       "wind_dir": 88.01775754988194,
+       "wind_speed": 7.722731453552842,
+       "gusts": 18.940389337856324,
+       "wind_dir_800": 81.80780123899382,
+       "wind_speed_800": 7.784373038672621,
+       "visibility": null,
+       "precip": 0.001953125,
+       "cloud_low": 100.00329994596541,
+       "humidity": 95.46009063720703
+      },
+      {
+       "h": 12,
+       "wind_dir": 92.75062444183277,
+       "wind_speed": 7.830394153296948,
+       "gusts": 19.56621778551489,
+       "wind_dir_800": 97.17328734223571,
+       "wind_speed_800": 6.410178244077008,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 100.00329994596541,
+       "humidity": 94.40134620666504
+      }
+     ]
+    },
+    "2026-12-01": null
+   }
+  },
+  "capbreton": {
+   "palombe": {
+    "2026-11-30": {
+     "level": "good",
+     "word": "Ça devrait passer",
+     "score": 3,
+     "total": 3,
+     "criteria": [
+      {
+       "ok": true,
+       "label": "Vent de secteur nord à sud-est",
+       "detail": "À 8 h : sud-est, 9 km/h"
+      },
+      {
+       "ok": true,
+       "label": "Pas de pluie dans la matinée",
+       "detail": "0.0 mm entre 7 h et 11 h"
+      },
+      {
+       "ok": true,
+       "label": "Ciel lisible, pas de brume",
+       "detail": "Nuages bas 73 % · brume à 10 h"
+      },
+      {
+       "ok": true,
+       "label": "Pas de coup de vent",
+       "detail": "Rafales jusqu'à 24 km/h",
+       "blocking": true
+      }
+     ],
+     "window": {
+      "label": "Fenêtre probable",
+      "start": 484,
+      "end": 679,
+      "text": "8 h 04 à 11 h 19"
+     },
+     "sunrise": "8 h 19",
+     "wind": {
+      "dir": 125,
+      "speed": 9,
+      "dir_short": "SE",
+      "dir_name": "sud-est",
+      "force": "léger"
+     },
+     "wind_800": {
+      "dir": 37,
+      "speed": 12,
+      "dir_short": "NE"
+     },
+     "reading": "Sud-est : vent de travers, les vols se rabattent sur la côte et passent plus bas.",
+     "fog": {
+      "hours": [
+       10
+      ],
+      "clear_at": 7,
+      "method": "humidite",
+      "min_visibility_m": null,
+      "max_humidity_pct": 97
+     },
+     "hours": [
+      {
+       "h": 6,
+       "wind_dir": 103.77262789569795,
+       "wind_speed": 16.749464998953044,
+       "gusts": 24.9076802065596,
+       "wind_dir_800": 50.438137635226894,
+       "wind_speed_800": 16.592493640106206,
+       "visibility": null,
+       "precip": 0.00048828125,
+       "cloud_low": 84.50329994596541,
+       "humidity": 95.2814826965332
+      },
+      {
+       "h": 7,
+       "wind_dir": 96.28952680528164,
+       "wind_speed": 13.202846455201508,
+       "gusts": 24.325186098553242,
+       "wind_dir_800": 54.59564646996586,
+       "wind_speed_800": 14.161943205344862,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 58.00329994596541,
+       "humidity": 95.50678443908691
+      },
+      {
+       "h": 8,
+       "wind_dir": 125.28271763026714,
+       "wind_speed": 8.977347898716108,
+       "gusts": 18.998096375819298,
+       "wind_dir_800": 36.64280929074198,
+       "wind_speed_800": 11.612633172121843,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 13.50329994596541,
+       "humidity": 93.97948455810547
+      },
+      {
+       "h": 9,
+       "wind_dir": 86.75430055614561,
+       "wind_speed": 12.523259766306728,
+       "gusts": 17.96210289951414,
+       "wind_dir_800": 44.8073044299864,
+       "wind_speed_800": 14.145123416256597,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 92.50329994596541,
+       "humidity": 95.44631004333496
+      },
+      {
+       "h": 10,
+       "wind_dir": 100.0034176420886,
+       "wind_speed": 11.822225169371814,
+       "gusts": 18.043110644258558,
+       "wind_dir_800": 57.97536469138288,
+       "wind_speed_800": 14.536817505087873,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 100.00329994596541,
+       "humidity": 97.19587516784668
+      },
+      {
+       "h": 11,
+       "wind_dir": 91.01775754988194,
+       "wind_speed": 14.697731453552842,
+       "gusts": 22.343514337856323,
+       "wind_dir_800": 74.36853032033815,
+       "wind_speed_800": 9.753161957944245,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 100.00329994596541,
+       "humidity": 96.83509063720703
+      },
+      {
+       "h": 12,
+       "wind_dir": 92.37562444183277,
+       "wind_speed": 12.274144153296948,
+       "gusts": 21.53496778551489,
+       "wind_dir_800": 89.66344354870841,
+       "wind_speed_800": 7.372633143559822,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 100.00329994596541,
+       "humidity": 94.08884620666504
+      }
+     ]
+    },
+    "2026-12-01": null
+   },
+   "grives": {
+    "2026-11-30": {
+     "level": "good",
+     "word": "Ça devrait passer",
+     "score": 3,
+     "total": 3,
+     "criteria": [
+      {
+       "ok": true,
+       "label": "Vent de nuit porteur (nord-ouest à est)",
+       "detail": "Moyenne de la nuit : est, 13 km/h"
+      },
+      {
+       "ok": true,
+       "label": "Nuit sèche",
+       "detail": "0.1 mm entre 19 h et 7 h"
+      },
+      {
+       "ok": true,
+       "label": "Aube calme et sèche",
+       "detail": "Vent moyen 12 km/h, pluie 0.0 mm (7 h – 10 h)"
+      }
+     ],
+     "window": {
+      "label": "Posées probables",
+      "start": 469,
+      "end": 630,
+      "text": "7 h 49 à 10 h 30"
+     },
+     "sunrise": "8 h 19",
+     "wind": {
+      "dir": 125,
+      "speed": 9,
+      "dir_short": "SE",
+      "dir_name": "sud-est",
+      "force": "léger"
+     },
+     "wind_800": {
+      "dir": 37,
+      "speed": 12,
+      "dir_short": "NE"
+     },
+     "reading": "Nuit à vent porteur et sèche : bonne nuit pour une arrivée de grives. Regarde les pins et les haies dès l'aube.",
+     "fog": {
+      "hours": [
+       10
+      ],
+      "clear_at": 7,
+      "method": "humidite",
+      "min_visibility_m": null,
+      "max_humidity_pct": 97
+     },
+     "hours": [
+      {
+       "h": 6,
+       "wind_dir": 103.77262789569795,
+       "wind_speed": 16.749464998953044,
+       "gusts": 24.9076802065596,
+       "wind_dir_800": 50.438137635226894,
+       "wind_speed_800": 16.592493640106206,
+       "visibility": null,
+       "precip": 0.00048828125,
+       "cloud_low": 84.50329994596541,
+       "humidity": 95.2814826965332
+      },
+      {
+       "h": 7,
+       "wind_dir": 96.28952680528164,
+       "wind_speed": 13.202846455201508,
+       "gusts": 24.325186098553242,
+       "wind_dir_800": 54.59564646996586,
+       "wind_speed_800": 14.161943205344862,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 58.00329994596541,
+       "humidity": 95.50678443908691
+      },
+      {
+       "h": 8,
+       "wind_dir": 125.28271763026714,
+       "wind_speed": 8.977347898716108,
+       "gusts": 18.998096375819298,
+       "wind_dir_800": 36.64280929074198,
+       "wind_speed_800": 11.612633172121843,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 13.50329994596541,
+       "humidity": 93.97948455810547
+      },
+      {
+       "h": 9,
+       "wind_dir": 86.75430055614561,
+       "wind_speed": 12.523259766306728,
+       "gusts": 17.96210289951414,
+       "wind_dir_800": 44.8073044299864,
+       "wind_speed_800": 14.145123416256597,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 92.50329994596541,
+       "humidity": 95.44631004333496
+      },
+      {
+       "h": 10,
+       "wind_dir": 100.0034176420886,
+       "wind_speed": 11.822225169371814,
+       "gusts": 18.043110644258558,
+       "wind_dir_800": 57.97536469138288,
+       "wind_speed_800": 14.536817505087873,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 100.00329994596541,
+       "humidity": 97.19587516784668
+      },
+      {
+       "h": 11,
+       "wind_dir": 91.01775754988194,
+       "wind_speed": 14.697731453552842,
+       "gusts": 22.343514337856323,
+       "wind_dir_800": 74.36853032033815,
+       "wind_speed_800": 9.753161957944245,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 100.00329994596541,
+       "humidity": 96.83509063720703
+      },
+      {
+       "h": 12,
+       "wind_dir": 92.37562444183277,
+       "wind_speed": 12.274144153296948,
+       "gusts": 21.53496778551489,
+       "wind_dir_800": 89.66344354870841,
+       "wind_speed_800": 7.372633143559822,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 100.00329994596541,
+       "humidity": 94.08884620666504
+      }
+     ]
+    },
+    "2026-12-01": null
+   }
+  },
+  "hossegor": {
+   "palombe": {
+    "2026-11-30": {
+     "level": "good",
+     "word": "Ça devrait passer",
+     "score": 3,
+     "total": 3,
+     "criteria": [
+      {
+       "ok": true,
+       "label": "Vent de secteur nord à sud-est",
+       "detail": "À 8 h : sud-est, 10 km/h"
+      },
+      {
+       "ok": true,
+       "label": "Pas de pluie dans la matinée",
+       "detail": "0.0 mm entre 7 h et 11 h"
+      },
+      {
+       "ok": true,
+       "label": "Ciel lisible, pas de brume",
+       "detail": "Nuages bas 71 % · brume à 11 h"
+      },
+      {
+       "ok": true,
+       "label": "Pas de coup de vent",
+       "detail": "Rafales jusqu'à 25 km/h",
+       "blocking": true
+      }
+     ],
+     "window": {
+      "label": "Fenêtre probable",
+      "start": 484,
+      "end": 679,
+      "text": "8 h 04 à 11 h 19"
+     },
+     "sunrise": "8 h 19",
+     "wind": {
+      "dir": 126,
+      "speed": 10,
+      "dir_short": "SE",
+      "dir_name": "sud-est",
+      "force": "léger"
+     },
+     "wind_800": {
+      "dir": 39,
+      "speed": 11,
+      "dir_short": "NE"
+     },
+     "reading": "Sud-est : vent de travers, les vols se rabattent sur la côte et passent plus bas.",
+     "fog": {
+      "hours": [
+       11
+      ],
+      "clear_at": 7,
+      "method": "humidite",
+      "min_visibility_m": null,
+      "max_humidity_pct": 97
+     },
+     "hours": [
+      {
+       "h": 6,
+       "wind_dir": 110.39762789569795,
+       "wind_speed": 17.818214998953046,
+       "gusts": 25.4983052065596,
+       "wind_dir_800": 50.61514212063594,
+       "wind_speed_800": 16.47755455863637,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 84.50329994596541,
+       "humidity": 95.6877326965332
+      },
+      {
+       "h": 7,
+       "wind_dir": 105.03952680528164,
+       "wind_speed": 15.396596455201507,
+       "gusts": 24.91581109855324,
+       "wind_dir_800": 52.733042831014075,
+       "wind_speed_800": 14.292653838294205,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 52.50329994596541,
+       "humidity": 94.72553443908691
+      },
+      {
+       "h": 8,
+       "wind_dir": 125.65771763026714,
+       "wind_speed": 9.877347898716108,
+       "gusts": 21.473096375819296,
+       "wind_dir_800": 39.03821739461,
+       "wind_speed_800": 11.271862736822719,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 5.503299945965409,
+       "humidity": 92.88573455810547
+      },
+      {
+       "h": 9,
+       "wind_dir": 95.12930055614561,
+       "wind_speed": 12.74825976630673,
+       "gusts": 18.27147789951414,
+       "wind_dir_800": 46.02678278922366,
+       "wind_speed_800": 15.102062544665097,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 99.00329994596541,
+       "humidity": 95.91506004333496
+      },
+      {
+       "h": 10,
+       "wind_dir": 99.5034176420886,
+       "wind_speed": 12.862850169371814,
+       "gusts": 18.464985644258558,
+       "wind_dir_800": 53.90030591216208,
+       "wind_speed_800": 15.183741239210205,
+       "visibility": null,
+       "precip": 0.0009765625,
+       "cloud_low": 100.00329994596541,
+       "humidity": 96.91462516784668
+      },
+      {
+       "h": 11,
+       "wind_dir": 102.26775754988194,
+       "wind_speed": 14.725856453552842,
+       "gusts": 22.934139337856323,
+       "wind_dir_800": 65.15550252915926,
+       "wind_speed_800": 11.342136863632254,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 100.00329994596541,
+       "humidity": 97.36634063720703
+      },
+      {
+       "h": 12,
+       "wind_dir": 96.25062444183277,
+       "wind_speed": 12.724144153296947,
+       "gusts": 20.888092785514893,
+       "wind_dir_800": 72.13054620687217,
+       "wind_speed_800": 8.57361307625016,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 100.00329994596541,
+       "humidity": 92.27634620666504
+      }
+     ]
+    },
+    "2026-12-01": null
+   },
+   "grives": {
+    "2026-11-30": {
+     "level": "good",
+     "word": "Ça devrait passer",
+     "score": 3,
+     "total": 3,
+     "criteria": [
+      {
+       "ok": true,
+       "label": "Vent de nuit porteur (nord-ouest à est)",
+       "detail": "Moyenne de la nuit : est, 14 km/h"
+      },
+      {
+       "ok": true,
+       "label": "Nuit sèche",
+       "detail": "0.0 mm entre 19 h et 7 h"
+      },
+      {
+       "ok": true,
+       "label": "Aube calme et sèche",
+       "detail": "Vent moyen 13 km/h, pluie 0.0 mm (7 h – 10 h)"
+      }
+     ],
+     "window": {
+      "label": "Posées probables",
+      "start": 469,
+      "end": 630,
+      "text": "7 h 49 à 10 h 30"
+     },
+     "sunrise": "8 h 19",
+     "wind": {
+      "dir": 126,
+      "speed": 10,
+      "dir_short": "SE",
+      "dir_name": "sud-est",
+      "force": "léger"
+     },
+     "wind_800": {
+      "dir": 39,
+      "speed": 11,
+      "dir_short": "NE"
+     },
+     "reading": "Nuit à vent porteur et sèche : bonne nuit pour une arrivée de grives. Regarde les pins et les haies dès l'aube.",
+     "fog": {
+      "hours": [
+       11
+      ],
+      "clear_at": 7,
+      "method": "humidite",
+      "min_visibility_m": null,
+      "max_humidity_pct": 97
+     },
+     "hours": [
+      {
+       "h": 6,
+       "wind_dir": 110.39762789569795,
+       "wind_speed": 17.818214998953046,
+       "gusts": 25.4983052065596,
+       "wind_dir_800": 50.61514212063594,
+       "wind_speed_800": 16.47755455863637,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 84.50329994596541,
+       "humidity": 95.6877326965332
+      },
+      {
+       "h": 7,
+       "wind_dir": 105.03952680528164,
+       "wind_speed": 15.396596455201507,
+       "gusts": 24.91581109855324,
+       "wind_dir_800": 52.733042831014075,
+       "wind_speed_800": 14.292653838294205,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 52.50329994596541,
+       "humidity": 94.72553443908691
+      },
+      {
+       "h": 8,
+       "wind_dir": 125.65771763026714,
+       "wind_speed": 9.877347898716108,
+       "gusts": 21.473096375819296,
+       "wind_dir_800": 39.03821739461,
+       "wind_speed_800": 11.271862736822719,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 5.503299945965409,
+       "humidity": 92.88573455810547
+      },
+      {
+       "h": 9,
+       "wind_dir": 95.12930055614561,
+       "wind_speed": 12.74825976630673,
+       "gusts": 18.27147789951414,
+       "wind_dir_800": 46.02678278922366,
+       "wind_speed_800": 15.102062544665097,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 99.00329994596541,
+       "humidity": 95.91506004333496
+      },
+      {
+       "h": 10,
+       "wind_dir": 99.5034176420886,
+       "wind_speed": 12.862850169371814,
+       "gusts": 18.464985644258558,
+       "wind_dir_800": 53.90030591216208,
+       "wind_speed_800": 15.183741239210205,
+       "visibility": null,
+       "precip": 0.0009765625,
+       "cloud_low": 100.00329994596541,
+       "humidity": 96.91462516784668
+      },
+      {
+       "h": 11,
+       "wind_dir": 102.26775754988194,
+       "wind_speed": 14.725856453552842,
+       "gusts": 22.934139337856323,
+       "wind_dir_800": 65.15550252915926,
+       "wind_speed_800": 11.342136863632254,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 100.00329994596541,
+       "humidity": 97.36634063720703
+      },
+      {
+       "h": 12,
+       "wind_dir": 96.25062444183277,
+       "wind_speed": 12.724144153296947,
+       "gusts": 20.888092785514893,
+       "wind_dir_800": 72.13054620687217,
+       "wind_speed_800": 8.57361307625016,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 100.00329994596541,
+       "humidity": 92.27634620666504
+      }
+     ]
+    },
+    "2026-12-01": null
+   }
+  },
+  "seignosse": {
+   "palombe": {
+    "2026-11-30": {
+     "level": "good",
+     "word": "Ça devrait passer",
+     "score": 3,
+     "total": 3,
+     "criteria": [
+      {
+       "ok": true,
+       "label": "Vent de secteur nord à sud-est",
+       "detail": "À 8 h : est, 7 km/h"
+      },
+      {
+       "ok": true,
+       "label": "Pas de pluie dans la matinée",
+       "detail": "0.0 mm entre 7 h et 11 h"
+      },
+      {
+       "ok": true,
+       "label": "Ciel lisible, pas de brume",
+       "detail": "Nuages bas 72 % · brume à 9 h"
+      },
+      {
+       "ok": true,
+       "label": "Pas de coup de vent",
+       "detail": "Rafales jusqu'à 20 km/h",
+       "blocking": true
+      }
+     ],
+     "window": {
+      "label": "Fenêtre probable",
+      "start": 484,
+      "end": 679,
+      "text": "8 h 04 à 11 h 19"
+     },
+     "sunrise": "8 h 19",
+     "wind": {
+      "dir": 109,
+      "speed": 7,
+      "dir_short": "E",
+      "dir_name": "est",
+      "force": "léger"
+     },
+     "wind_800": {
+      "dir": 39,
+      "speed": 12,
+      "dir_short": "NE"
+     },
+     "reading": "Vent d'est : les vols dérivent vers la côte et longent la dune.",
+     "fog": {
+      "hours": [
+       9
+      ],
+      "clear_at": 7,
+      "method": "humidite",
+      "min_visibility_m": null,
+      "max_humidity_pct": 97
+     },
+     "hours": [
+      {
+       "h": 6,
+       "wind_dir": 106.64762789569795,
+       "wind_speed": 10.561964998953044,
+       "gusts": 22.2639302065596,
+       "wind_dir_800": 49.898536799581734,
+       "wind_speed_800": 15.620271779211798,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 56.00329994596541,
+       "humidity": 96.4064826965332
+      },
+      {
+       "h": 7,
+       "wind_dir": 106.53952680528164,
+       "wind_speed": 9.855971455201507,
+       "gusts": 20.21893609855324,
+       "wind_dir_800": 52.09896050152554,
+       "wind_speed_800": 13.630767983200633,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 57.50329994596541,
+       "humidity": 96.28803443908691
+      },
+      {
+       "h": 8,
+       "wind_dir": 108.65771763026714,
+       "wind_speed": 6.502347898716107,
+       "gusts": 19.166846375819297,
+       "wind_dir_800": 38.59728032707841,
+       "wind_speed_800": 12.281873238663469,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 5.003299945965409,
+       "humidity": 95.38573455810547
+      },
+      {
+       "h": 9,
+       "wind_dir": 96.75430055614561,
+       "wind_speed": 7.7138847663067285,
+       "gusts": 14.840227899514138,
+       "wind_dir_800": 42.162372580413376,
+       "wind_speed_800": 17.02970700762744,
+       "visibility": null,
+       "precip": 0.0009765625,
+       "cloud_low": 99.00329994596541,
+       "humidity": 97.22756004333496
+      },
+      {
+       "h": 10,
+       "wind_dir": 93.2534176420886,
+       "wind_speed": 8.194100169371813,
+       "gusts": 17.199360644258558,
+       "wind_dir_800": 47.31011833111086,
+       "wind_speed_800": 15.849064956096454,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 100.00329994596541,
+       "humidity": 96.94587516784668
+      },
+      {
+       "h": 11,
+       "wind_dir": 101.89275754988194,
+       "wind_speed": 8.144606453552843,
+       "gusts": 18.771639337856325,
+       "wind_dir_800": 54.908897707759934,
+       "wind_speed_800": 11.616335174603769,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 100.00329994596541,
+       "humidity": 96.52259063720703
+      },
+      {
+       "h": 12,
+       "wind_dir": 96.25062444183277,
+       "wind_speed": 9.011644153296947,
+       "gusts": 20.494342785514892,
+       "wind_dir_800": 59.37626295760248,
+       "wind_speed_800": 8.698124072656995,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 100.00329994596541,
+       "humidity": 90.83884620666504
+      }
+     ]
+    },
+    "2026-12-01": null
+   },
+   "grives": {
+    "2026-11-30": {
+     "level": "good",
+     "word": "Ça devrait passer",
+     "score": 3,
+     "total": 3,
+     "criteria": [
+      {
+       "ok": true,
+       "label": "Vent de nuit porteur (nord-ouest à est)",
+       "detail": "Moyenne de la nuit : est, 9 km/h"
+      },
+      {
+       "ok": true,
+       "label": "Nuit sèche",
+       "detail": "0.0 mm entre 19 h et 7 h"
+      },
+      {
+       "ok": true,
+       "label": "Aube calme et sèche",
+       "detail": "Vent moyen 8 km/h, pluie 0.0 mm (7 h – 10 h)"
+      }
+     ],
+     "window": {
+      "label": "Posées probables",
+      "start": 469,
+      "end": 630,
+      "text": "7 h 49 à 10 h 30"
+     },
+     "sunrise": "8 h 19",
+     "wind": {
+      "dir": 109,
+      "speed": 7,
+      "dir_short": "E",
+      "dir_name": "est",
+      "force": "léger"
+     },
+     "wind_800": {
+      "dir": 39,
+      "speed": 12,
+      "dir_short": "NE"
+     },
+     "reading": "Nuit à vent porteur et sèche : bonne nuit pour une arrivée de grives. Regarde les pins et les haies dès l'aube.",
+     "fog": {
+      "hours": [
+       9
+      ],
+      "clear_at": 7,
+      "method": "humidite",
+      "min_visibility_m": null,
+      "max_humidity_pct": 97
+     },
+     "hours": [
+      {
+       "h": 6,
+       "wind_dir": 106.64762789569795,
+       "wind_speed": 10.561964998953044,
+       "gusts": 22.2639302065596,
+       "wind_dir_800": 49.898536799581734,
+       "wind_speed_800": 15.620271779211798,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 56.00329994596541,
+       "humidity": 96.4064826965332
+      },
+      {
+       "h": 7,
+       "wind_dir": 106.53952680528164,
+       "wind_speed": 9.855971455201507,
+       "gusts": 20.21893609855324,
+       "wind_dir_800": 52.09896050152554,
+       "wind_speed_800": 13.630767983200633,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 57.50329994596541,
+       "humidity": 96.28803443908691
+      },
+      {
+       "h": 8,
+       "wind_dir": 108.65771763026714,
+       "wind_speed": 6.502347898716107,
+       "gusts": 19.166846375819297,
+       "wind_dir_800": 38.59728032707841,
+       "wind_speed_800": 12.281873238663469,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 5.003299945965409,
+       "humidity": 95.38573455810547
+      },
+      {
+       "h": 9,
+       "wind_dir": 96.75430055614561,
+       "wind_speed": 7.7138847663067285,
+       "gusts": 14.840227899514138,
+       "wind_dir_800": 42.162372580413376,
+       "wind_speed_800": 17.02970700762744,
+       "visibility": null,
+       "precip": 0.0009765625,
+       "cloud_low": 99.00329994596541,
+       "humidity": 97.22756004333496
+      },
+      {
+       "h": 10,
+       "wind_dir": 93.2534176420886,
+       "wind_speed": 8.194100169371813,
+       "gusts": 17.199360644258558,
+       "wind_dir_800": 47.31011833111086,
+       "wind_speed_800": 15.849064956096454,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 100.00329994596541,
+       "humidity": 96.94587516784668
+      },
+      {
+       "h": 11,
+       "wind_dir": 101.89275754988194,
+       "wind_speed": 8.144606453552843,
+       "gusts": 18.771639337856325,
+       "wind_dir_800": 54.908897707759934,
+       "wind_speed_800": 11.616335174603769,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 100.00329994596541,
+       "humidity": 96.52259063720703
+      },
+      {
+       "h": 12,
+       "wind_dir": 96.25062444183277,
+       "wind_speed": 9.011644153296947,
+       "gusts": 20.494342785514892,
+       "wind_dir_800": 59.37626295760248,
+       "wind_speed_800": 8.698124072656995,
+       "visibility": null,
+       "precip": 0.0,
+       "cloud_low": 100.00329994596541,
+       "humidity": 90.83884620666504
+      }
+     ]
+    },
+    "2026-12-01": null
+   }
+  }
+ },
+ "flash": {
+  "window_hours": 24,
+  "radius_km": 150,
+  "center": {
+   "lat": 43.64,
+   "lon": -1.45
+  },
+  "precision": "position arrondie à 0,1° (environ 10 km)",
+  "points": [],
+  "derive_dernier_signal_amont": null
+ },
+ "comptages": {
+  "source": "palombe.com / GIFS France",
+  "role": "aval",
+  "season": 2026,
+  "J": {
+   "date": "2026-11-18",
+   "url": "https://www.palombe.com/migration/comptages.php?year=2026",
+   "meteo_code": "meteo1",
+   "note": "La campagne de suivi de la migration s'achève ce jour sur les cols pyrénéens avec des conditions météorologiques variées.",
+   "postes": [
+    {
+     "poste": "Arnéguy",
+     "aller": {
+      "oiseaux": 0,
+      "vols": 0
+     },
+     "retour": {
+      "oiseaux": 0,
+      "vols": 0
+     }
+    },
+    {
+     "poste": "Banca",
+     "aller": {
+      "oiseaux": 12,
+      "vols": 1
+     },
+     "retour": {
+      "oiseaux": 0,
+      "vols": 0
+     }
+    },
+    {
+     "poste": "Sare",
+     "aller": {
+      "oiseaux": 0,
+      "vols": 0
+     },
+     "retour": {
+      "oiseaux": 1,
+      "vols": 1
+     }
+    },
+    {
+     "poste": "Urrugne",
+     "aller": {
+      "oiseaux": 0,
+      "vols": 0
+     },
+     "retour": {
+      "oiseaux": 204,
+      "vols": 5
+     }
+    }
+   ]
+  },
+  "J-1": {
+   "date": "2026-11-17",
+   "url": "https://www.palombe.com/migration/comptages.php?year=2026",
+   "meteo_code": "meteo3",
+   "note": "La migration reste très faible avec peu de mouvements observés sur l'ensemble des cols.",
+   "postes": [
+    {
+     "poste": "Arnéguy",
+     "aller": {
+      "oiseaux": 0,
+      "vols": 0
+     },
+     "retour": {
+      "oiseaux": 0,
+      "vols": 0
+     }
+    },
+    {
+     "poste": "Banca",
+     "aller": {
+      "oiseaux": 3,
+      "vols": 1
+     },
+     "retour": {
+      "oiseaux": 0,
+      "vols": 0
+     }
+    },
+    {
+     "poste": "Sare",
+     "aller": {
+      "oiseaux": 0,
+      "vols": 0
+     },
+     "retour": {
+      "oiseaux": 0,
+      "vols": 0
+     }
+    },
+    {
+     "poste": "Urrugne",
+     "aller": {
+      "oiseaux": 0,
+      "vols": 0
+     },
+     "retour": {
+      "oiseaux": 19,
+      "vols": 1
+     }
+    }
+   ]
+  },
+  "cumul_saison_aller_4_postes": 1028691,
+  "derive_comparaison": {
+   "meme_date": "11-18",
+   "saisons": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "moyenne_cumul_aller_a_date": 1732927,
+   "moyenne_jour_aller": 20715,
+   "ecart_cumul_pct": -41
+  }
+ },
+ "observations": {
+  "source": "palombe.com (observations)",
+  "url": "https://www.palombe.com/migration/observations.php",
+  "par_jour": {
+   "2026-11-30": [],
+   "2026-11-29": []
+  }
+ },
+ "meteo": {
+  "labenne": [
+   {
+    "date": "2026-11-30",
+    "vent_max": 9.609316218271852,
+    "rafales_max": 22.57559780124575,
+    "pluie_mm": 0.0,
+    "nuages_moy": 91
+   }
+  ],
+  "capbreton": [
+   {
+    "date": "2026-11-30",
+    "vent_max": 17.681191218271852,
+    "rafales_max": 25.92247280124575,
+    "pluie_mm": 0.1,
+    "nuages_moy": 88
+   }
+  ],
+  "hossegor": [
+   {
+    "date": "2026-11-30",
+    "vent_max": 19.39681621827185,
+    "rafales_max": 27.025074984692036,
+    "pluie_mm": 0.0,
+    "nuages_moy": 82
+   }
+  ],
+  "seignosse": [
+   {
+    "date": "2026-11-30",
+    "vent_max": 11.746816218271851,
+    "rafales_max": 24.20684780124575,
+    "pluie_mm": 0.0,
+    "nuages_moy": 82
+   }
+  ]
+ },
+ "sources": [
+  {
+   "id": "palombe_flash",
+   "label": "Flash migration",
+   "owner": "palombe.com",
+   "url": "https://www.palombe.com/flash/flash.php",
+   "status": "vide",
+   "rows": 0,
+   "message": "",
+   "checked_at": "2026-11-30T12:10:10Z",
+   "last_ok_at": "2026-11-20T22:10:32Z",
+   "in_season": false
+  },
+  {
+   "id": "palombe_comptages",
+   "label": "Comptages des cols",
+   "owner": "palombe.com / GIFS France",
+   "url": "https://www.palombe.com/migration/comptages.php",
+   "status": "ok",
+   "rows": 224,
+   "message": "",
+   "checked_at": "2026-11-29T20:58:22Z",
+   "last_ok_at": "2026-11-29T20:58:22Z",
+   "in_season": false
+  },
+  {
+   "id": "palombe_observations",
+   "label": "Observations des chasseurs",
+   "owner": "palombe.com",
+   "url": "https://www.palombe.com/migration/observations.php",
+   "status": "ok",
+   "rows": 41,
+   "message": "",
+   "checked_at": "2026-11-30T12:10:16Z",
+   "last_ok_at": "2026-11-30T12:10:16Z",
+   "in_season": false
+  },
+  {
+   "id": "trektellen",
+   "label": "Comptages Organbidexka",
+   "owner": "Trektellen",
+   "url": "https://www.trektellen.org/site/info/2133",
+   "status": "bloquée",
+   "rows": 0,
+   "message": "protection anti-robots (403) sur https://www.trektellen.org/site/totals/2133/2026",
+   "checked_at": "2026-11-29T12:38:13Z",
+   "last_ok_at": null,
+   "in_season": false
+  },
+  {
+   "id": "meteo",
+   "label": "Météo, modèle AROME",
+   "owner": "Météo-France (données publiques)",
+   "url": "https://www.data.gouv.fr/datasets/65bd12d7bfd26e26804204cb",
+   "status": "vide",
+   "rows": 0,
+   "message": "run 2026-11-13T00:00:00Z",
+   "checked_at": "2026-11-30T12:10:09Z",
+   "last_ok_at": "2026-11-29T20:58:15Z",
+   "in_season": true
+  }
+ ]
+}
